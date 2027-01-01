@@ -142,6 +142,7 @@ dependencyManagement {
             'org.apache.logging.log4j:log4j-api',
             'org.apache.logging.log4j:log4j-to-slf4j',
             'at.yawk.lz4:lz4-java',
+            'org.apache.tomcat.embed:tomcat-embed-core',
         ].each { module ->
             dependency "${module}:${patchVersion(module)}"
         }
